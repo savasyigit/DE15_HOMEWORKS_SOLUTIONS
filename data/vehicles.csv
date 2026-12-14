@@ -1,0 +1,41 @@
+vehicle_id,user_id,make,model,model_year,connector_type,battery_kwh
+1,1,Hyundai,Kona Electric,2021,CCS,64.0
+2,2,Togg,T10X,2022,CCS,88.5
+3,3,Nissan,Leaf,2023,CHAdeMO,40.0
+4,4,BMW,iX3,2024,CCS,80.0
+5,5,Renault,Zoe,2019,Type 2,52.0
+6,6,Fiat,500e,2020,Type 2,42.0
+7,7,Tesla,Model Y,2021,CCS,75.0
+8,8,Hyundai,Kona Electric,2022,CCS,64.0
+9,9,Togg,T10X,2023,CCS,88.5
+10,10,Nissan,Leaf,2024,CHAdeMO,40.0
+11,11,BMW,iX3,2019,CCS,80.0
+12,12,Renault,Zoe,2020,Type 2,52.0
+13,13,Fiat,500e,2021,Type 2,42.0
+14,14,Tesla,Model Y,2022,CCS,75.0
+15,15,Hyundai,Kona Electric,2023,CCS,64.0
+16,16,Togg,T10X,2024,CCS,88.5
+17,17,Nissan,Leaf,2019,CHAdeMO,40.0
+18,18,BMW,iX3,2020,CCS,80.0
+19,19,Renault,Zoe,2021,Type 2,52.0
+20,20,Fiat,500e,2022,Type 2,42.0
+21,21,Tesla,Model Y,2023,CCS,75.0
+22,22,Hyundai,Kona Electric,2024,CCS,64.0
+23,23,Togg,T10X,2019,CCS,88.5
+24,24,Nissan,Leaf,2020,CHAdeMO,40.0
+25,25,BMW,iX3,2021,CCS,80.0
+26,26,Renault,Zoe,2022,Type 2,52.0
+27,27,Fiat,500e,2023,Type 2,42.0
+28,28,Tesla,Model Y,2024,CCS,75.0
+29,29,Hyundai,Kona Electric,2019,CCS,64.0
+30,30,Togg,T10X,2020,CCS,88.5
+31,3,Hyundai,Kona Electric,2024,CCS,64.0
+32,6,BMW,iX3,2021,CCS,80.0
+33,9,Tesla,Model Y,2024,CCS,75.0
+34,12,Nissan,Leaf,2021,CHAdeMO,40.0
+35,15,Fiat,500e,2024,Type 2,42.0
+36,18,Togg,T10X,2021,CCS,88.5
+37,21,Renault,Zoe,2024,Type 2,52.0
+38,24,Hyundai,Kona Electric,2021,CCS,64.0
+39,27,BMW,iX3,2024,CCS,80.0
+40,30,Tesla,Model Y,2021,CCS,75.0
