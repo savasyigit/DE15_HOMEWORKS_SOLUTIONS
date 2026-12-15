@@ -1,0 +1,13 @@
+station_id,network_id,name,address_line,city,country,latitude,longitude,opening_hours,price_per_kwh,phone
+1,1,VoltWay Kadikoy,Bagdat Cd. 120,Istanbul,Turkey,40.976500,29.064000,24/7,9.900,+902160000001
+2,1,VoltWay Levent,Buyukdere Cd. 185,Istanbul,Turkey,41.081000,29.011000,24/7,10.400,+902120000002
+3,2,ChargeHub Cankaya,Ataturk Blv. 90,Ankara,Turkey,39.910000,32.854000,07:00 - 23:00,8.750,+903120000003
+4,2,ChargeHub Esenboga,Airport Rd. 1,Ankara,Turkey,40.124000,32.995000,24/7,11.200,
+5,3,GreenPlug Alsancak,Kibris Sehitleri Cd. 4,Izmir,Turkey,38.437000,27.143000,08:00 - 22:00,8.200,+902320000005
+6,3,GreenPlug Bornova,Ankara Cd. 55,Izmir,Turkey,38.462000,27.216000,24/7,8.900,
+7,1,VoltWay Nilufer,FSM Blv. 300,Bursa,Turkey,40.215000,28.983000,24/7,9.300,+902240000007
+8,2,ChargeHub Lara,Lara Cd. 12,Antalya,Turkey,36.856000,30.780000,24/7,9.600,
+9,3,GreenPlug Odunpazari,Ismet Inonu Cd. 77,Eskisehir,Turkey,39.766000,30.525000,07:00 - 23:00,7.900,+902220000009
+10,1,VoltWay Bolu Highway,TEM Rest Area 2,Bolu,Turkey,40.735000,31.606000,24/7,11.500,+903740000010
+11,2,ChargeHub Afyon Highway,D-300 km 14,Afyon,Turkey,38.756000,30.538000,24/7,10.900,
+12,3,GreenPlug Konak,Cumhuriyet Blv. 8,Izmir,Turkey,38.419000,27.128000,08:00 - 22:00,8.400,

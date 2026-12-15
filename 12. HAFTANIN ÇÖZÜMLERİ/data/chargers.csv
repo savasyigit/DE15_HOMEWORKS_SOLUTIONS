@@ -1,0 +1,37 @@
+charger_id,station_id,connector_type,max_power_kw,status
+1,1,Type 2,22.0,Available
+2,1,CCS,120.0,Available
+3,1,CCS,60.0,Available
+4,2,Type 2,22.0,Available
+5,2,CCS,120.0,Out of Service
+6,2,CCS,60.0,Available
+7,2,CHAdeMO,50.0,Available
+8,3,Type 2,22.0,Available
+9,3,CCS,120.0,Available
+10,4,Type 2,22.0,Available
+11,4,CCS,120.0,Available
+12,4,CCS,60.0,Available
+13,5,Type 2,22.0,Available
+14,5,CCS,120.0,Available
+15,5,CCS,60.0,Available
+16,5,CHAdeMO,50.0,Available
+17,6,Type 2,22.0,Available
+18,6,CCS,120.0,Available
+19,7,Type 2,22.0,Available
+20,7,CCS,120.0,Available
+21,7,CCS,60.0,Available
+22,8,Type 2,22.0,Available
+23,8,CCS,120.0,Out of Service
+24,8,CCS,60.0,Available
+25,8,CHAdeMO,50.0,Available
+26,9,Type 2,22.0,Available
+27,9,CCS,120.0,Available
+28,10,Type 2,22.0,Available
+29,10,CCS,120.0,Available
+30,10,CCS,60.0,Available
+31,11,Type 2,22.0,Available
+32,11,CCS,120.0,Available
+33,11,CCS,60.0,Available
+34,11,CHAdeMO,50.0,Available
+35,12,Type 2,22.0,Available
+36,12,CCS,120.0,Available
